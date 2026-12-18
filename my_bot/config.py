@@ -8,7 +8,7 @@ if os.path.exists(ENV_PATH):
         if key and not key.startswith("#"):
             os.environ.setdefault(key, value)
 
-API_KEY = os.environ.get("GEMINI_API_KEY") or os.environ.get("API_KEY")
+API_KEY = os.environ.get("API_KEY")
 MAX_ARTICLES = int(os.environ.get("MAX_ARTICLES") or 0)
-STORE_NAME = os.environ.get("STORE_DISPLAY_NAME") or "kb-articles"
-MODEL = os.environ.get("GEMINI_MODEL") or "gemini-3.5-flash"
+STORE_NAME = os.environ.get("STORE_DISPLAY_NAME") or "articles"
+MODEL = os.environ.get("GEMINI_MODEL") or "gemini-3.8-flash"

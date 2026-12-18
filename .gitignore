@@ -5,3 +5,4 @@ venv/
 .env
 
 articles/
+.pytest_cache/

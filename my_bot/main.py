@@ -10,8 +10,8 @@ def main():
     question = " ".join(sys.argv[1:]) or "How do I add a YouTube video?"
 
     client = genai.Client(api_key=config.API_KEY)
-    store = handle_store(client, config.STORE_NAME)
-    if not store.active_documents_count:
+    store = handle_store(client, config.STORE_NAME, create=False)
+    if not store or not store.active_documents_count:
         print(f"Store '{config.STORE_NAME}' has no documents. Run: python main.py")
         return
 

@@ -1,0 +1,11 @@
+services:
+  - type: cron
+    name: fullstack-takehome-test
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    schedule: "0 2 * * *"
+    envVars:
+      - key: API_KEY
+        sync: false
+      - key: STORE_DISPLAY_NAME
+        value: articles

@@ -1,0 +1,16 @@
+.git
+.gitignore
+.venv/
+venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+.env
+**/.env
+articles/
+tests/
+requirements-dev.txt
+pyproject.toml
+render.yaml
+*.md
