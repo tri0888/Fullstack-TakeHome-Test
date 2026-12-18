@@ -19,7 +19,8 @@ def handle_tags(soup):
                 src = tag.find("source").get("src")
             if not src:
                 continue
-    
+
+            label, url = None, None
             if tag.name == "video":
                 label, url = "Video", src
             elif "youtube" in src and "/embed/" in src:

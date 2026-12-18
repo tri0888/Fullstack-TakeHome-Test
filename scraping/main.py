@@ -1,14 +1,8 @@
-import requests
-
+from scraping.src.app.fetch_articles import fetch_articles
 from scraping.src.app.save_article import content_hash, save_article
 
 def main():
-    url = "https://support.optisigns.com/api/v2/help_center/en-us/articles.json?per_page=100"
-    articles = []
-    while url:
-        data = requests.get(url).json()
-        articles += data["articles"]
-        url = data["next_page"]
+    articles = fetch_articles()
 
     for article in articles:
         path, md = save_article(article)
