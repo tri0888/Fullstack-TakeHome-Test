@@ -24,14 +24,13 @@ copy my_bot\.env.sample my_bot\.env                  # then fill in API_KEY
 - Last run:
 
 ```
-2026-12-18T18:28:05.378551484Z ==> Deploying...
-2026-12-18T18:28:05.764288541Z ==> Your service is live 🎉
-2026-12-18T18:29:06.191622216Z ==> Cron job run started
-2026-12-18T18:29:37.044390555Z added articles/35184720136595-how-to-install-a-root-certificate-and-display-an-internal-website-on-screens.md
-...
-2026-12-18T18:53:55.942823633Z added articles/360016382473-how-to-use-the-website-app-and-display-urls-on-optisigns.md
-2026-12-18T18:53:55.942845984Z added=344 updated=0 skipped=55 removed=0 chunks≈1150
-2026-12-18T18:53:59.189590913Z ==> Cron job run finished successfully
+2026-12-19T02:00:19.54452163Z ==> Cron job run started
+2026-12-19T02:01:11.06085435Z updated articles/6091289267475-how-to-use-the-matterport-app.md
+2026-12-19T02:01:16.039722498Z updated articles/360060919453-how-to-use-the-zendesk-app.md
+2026-12-19T02:01:20.659591017Z updated articles/360049159814-how-to-use-the-walls-io-app.md
+2026-12-19T02:01:25.517722482Z updated articles/360046859534-how-to-use-the-twitch-app.md
+2026-12-19T02:01:25.517742623Z added=0 updated=4 skipped=395 removed=0 chunks≈11
+2026-12-19T02:01:31.312974962Z ==> Cron job run finished successfully
 ```
 
 ## Assistant answer
